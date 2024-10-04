@@ -4,17 +4,12 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>World Map with GeoJSON</title>
-
-    <!-- Leaflet CSS for the map -->
     <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
-
     <style>
-        /* Set the height for the map container */
         #map {
-            height: 600px;  /* Adjust the height as needed */
+            height: 600px;
             width: 100%;
         }
-        /* Basic styling for the tooltip */
         .tooltip {
             background: white;
             padding: 5px;
@@ -24,55 +19,40 @@
     </style>
 </head>
 <body>
-
     <h1>Interactive World Map with GeoJSON</h1>
-    
-    <!-- Div element where the map will be rendered -->
     <div id="map"></div>
-
-    <!-- Leaflet JavaScript for rendering the map -->
     <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
-
-    <!-- JavaScript code to initialize and handle the map -->
     <script>
-        // Initialize the map, center on [latitude, longitude], set default zoom
-        const map = L.map('map').setView([20, 0], 2);  // Center the map on the equator, zoom level 2
-
-        // Add a tile layer from OpenStreetMap
+        const map = L.map('map').setView([20, 0], 2);
         L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
             maxZoom: 18,
             attribution: '© OpenStreetMap contributors'
         }).addTo(map);
 
-        // Fetch country data from the Flask API
         async function fetchCountryData() {
-            const response = await fetch('/world_map/countries');
+            const response = await fetch('/lorawan_world_map/countries');
             return await response.json();
         }
 
-        // Fetch and load GeoJSON data for countries
         async function loadGeoJsonData() {
-            const geoJsonResponse = await fetch('/static/countries.geojson'); // GeoJSON file should be placed in the static folder
+            const geoJsonResponse = await fetch('/lorawan_world_map/countries.geojson');
             const geoJsonData = await geoJsonResponse.json();
 
-            const countries = await fetchCountryData();  // Fetch country data from Flask API
+            const countries = await fetchCountryData();
 
-            // Add GeoJSON layer to the map
             L.geoJSON(geoJsonData, {
                 style: function(feature) {
-                    // Customize the style for each country (colors, borders, etc.)
                     return {
-                        color: "blue",  // Country border color
+                        color: "blue",
                         weight: 2,
                         fillOpacity: 0.5
                     };
                 },
                 onEachFeature: function(feature, layer) {
-                    const countryName = feature.properties.name;  // Country name from GeoJSON
-                    const data = countries[countryName];  // Get corresponding country data
+                    const countryName = feature.properties.name;
+                    const data = countries[countryName];
 
                     if (data) {
-                        // Tooltip content based on the API data
                         const tooltipContent = `
                             <div class="tooltip">
                                 <strong>${countryName}</strong><br>
@@ -85,18 +65,13 @@
                                 LoRa Alliance Certification: ${data.lora_alliance_certification}
                             </div>
                         `;
-
-                        // Bind tooltip to each country boundary (layer)
                         layer.bindTooltip(tooltipContent);
                     }
                 }
             }).addTo(map);
         }
 
-        // Load GeoJSON data and add it to the map
         loadGeoJsonData();
-
     </script>
-
 </body>
 </html>

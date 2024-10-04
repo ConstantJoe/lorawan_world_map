@@ -39,5 +39,4 @@ def get_countries():
 # API endpoint to fetch the GeoJSON file
 @map_bp.route('/countries.geojson')
 def get_geojson():
-    # Using send_from_directory to serve the file from the static folder
-    return send_from_directory(current_app.static_folder, 'countries.geojson')
+    return send_from_directory(map_bp.static_folder, 'countries.geojson')

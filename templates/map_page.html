@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>World Map with GeoJSON</title>
+
+    <!-- Leaflet CSS for the map -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+
+    <style>
+        /* Set the height for the map container */
+        #map {
+            height: 600px;  /* Adjust the height as needed */
+            width: 100%;
+        }
+        /* Basic styling for the tooltip */
+        .tooltip {
+            background: white;
+            padding: 5px;
+            border-radius: 5px;
+            box-shadow: 0 0 5px rgba(0, 0, 0, 0.5);
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Interactive World Map with GeoJSON</h1>
+    
+    <!-- Div element where the map will be rendered -->
+    <div id="map"></div>
+
+    <!-- Leaflet JavaScript for rendering the map -->
+    <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+
+    <!-- JavaScript code to initialize and handle the map -->
+    <script>
+        // Initialize the map, center on [latitude, longitude], set default zoom
+        const map = L.map('map').setView([20, 0], 2);  // Center the map on the equator, zoom level 2
+
+        // Add a tile layer from OpenStreetMap
+        L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+            maxZoom: 18,
+            attribution: '© OpenStreetMap contributors'
+        }).addTo(map);
+
+        // Fetch country data from the Flask API
+        async function fetchCountryData() {
+            const response = await fetch('/world_map/countries');
+            return await response.json();
+        }
+
+        // Fetch and load GeoJSON data for countries
+        async function loadGeoJsonData() {
+            const geoJsonResponse = await fetch('/static/countries.geojson'); // GeoJSON file should be placed in the static folder
+            const geoJsonData = await geoJsonResponse.json();
+
+            const countries = await fetchCountryData();  // Fetch country data from Flask API
+
+            // Add GeoJSON layer to the map
+            L.geoJSON(geoJsonData, {
+                style: function(feature) {
+                    // Customize the style for each country (colors, borders, etc.)
+                    return {
+                        color: "blue",  // Country border color
+                        weight: 2,
+                        fillOpacity: 0.5
+                    };
+                },
+                onEachFeature: function(feature, layer) {
+                    const countryName = feature.properties.name;  // Country name from GeoJSON
+                    const data = countries[countryName];  // Get corresponding country data
+
+                    if (data) {
+                        // Tooltip content based on the API data
+                        const tooltipContent = `
+                            <div class="tooltip">
+                                <strong>${countryName}</strong><br>
+                                Frequency Band: ${data.frequency_band}<br>
+                                LoRaWAN Region: ${data.lorawan_region}<br>
+                                RF Testing Required: ${data.rf_testing_required}<br>
+                                Hazardous Location Certification: ${data.hazloc_cert_required}<br>
+                                Label Requirements: ${data.label_requirements}<br>
+                                IoT Cybersecurity Regulations: ${data.iot_cybersecurity_regulations}<br>
+                                LoRa Alliance Certification: ${data.lora_alliance_certification}
+                            </div>
+                        `;
+
+                        // Bind tooltip to each country boundary (layer)
+                        layer.bindTooltip(tooltipContent);
+                    }
+                }
+            }).addTo(map);
+        }
+
+        // Load GeoJSON data and add it to the map
+        loadGeoJsonData();
+
+    </script>
+
+</body>
+</html>

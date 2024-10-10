@@ -10,23 +10,23 @@ def map_page():
 
 # Example country data
 countries_data = {
-    "United States": {
+    "United States of America": {
         "frequency_band": "915 MHz",
         "lorawan_region": "US915",
         "rf_testing_required": "Yes",
-        "hazloc_cert_required": "Yes",
-        "label_requirements": "None",
-        "iot_cybersecurity_regulations": "CMMC",
-        "lora_alliance_certification": "Available"
+        "hazloc_cert_required": "UL",
+        "label_requirements": "Yes",
+        "iot_cybersecurity_regulations": "Yes",
+        "lora_alliance_certification": "Yes"
     },
     "Germany": {
         "frequency_band": "868 MHz",
         "lorawan_region": "EU868",
         "rf_testing_required": "Yes",
-        "hazloc_cert_required": "Yes",
-        "label_requirements": "CE Mark",
-        "iot_cybersecurity_regulations": "GDPR",
-        "lora_alliance_certification": "Available"
+        "hazloc_cert_required": "ATEX",
+        "label_requirements": "Yes",
+        "iot_cybersecurity_regulations": "Yes",
+        "lora_alliance_certification": "Yes"
     },
     # More countries as needed...
 }

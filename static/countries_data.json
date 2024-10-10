@@ -1,0 +1,179 @@
+United Arab Emirates
+French Southern and Antarctic Lands
+
+TODO: write a python file to generate this... get countries from countries.geojson
+{
+    "Aruba": {
+        "frequency_band": "915 MHz",
+        "lorawan_region": "US915",
+        "rf_testing_required": "Yes",
+        "hazloc_cert_required": "Yes",
+        "label_requirements": "None",
+        "iot_cybersecurity_regulations": "CMMC",
+        "lora_alliance_certification": "Available"
+    },
+    "Afghanistan": {
+        "frequency_band": "915 MHz",
+        "lorawan_region": "US915",
+        "rf_testing_required": "Yes",
+        "hazloc_cert_required": "Yes",
+        "label_requirements": "None",
+        "iot_cybersecurity_regulations": "CMMC",
+        "lora_alliance_certification": "Available"
+    },
+    "Angola": {
+        "frequency_band": "915 MHz",
+        "lorawan_region": "US915",
+        "rf_testing_required": "Yes",
+        "hazloc_cert_required": "Yes",
+        "label_requirements": "None",
+        "iot_cybersecurity_regulations": "CMMC",
+        "lora_alliance_certification": "Available"
+    },
+    "Anguilla": {
+        "frequency_band": "915 MHz",
+        "lorawan_region": "US915",
+        "rf_testing_required": "Yes",
+        "hazloc_cert_required": "Yes",
+        "label_requirements": "None",
+        "iot_cybersecurity_regulations": "CMMC",
+        "lora_alliance_certification": "Available"
+    },
+    "Albania": {
+        "frequency_band": "915 MHz",
+        "lorawan_region": "US915",
+        "rf_testing_required": "Yes",
+        "hazloc_cert_required": "Yes",
+        "label_requirements": "None",
+        "iot_cybersecurity_regulations": "CMMC",
+        "lora_alliance_certification": "Available"
+    },
+    "Aland": {
+        "frequency_band": "915 MHz",
+        "lorawan_region": "US915",
+        "rf_testing_required": "Yes",
+        "hazloc_cert_required": "Yes",
+        "label_requirements": "None",
+        "iot_cybersecurity_regulations": "CMMC",
+        "lora_alliance_certification": "Available"
+    },
+    "Andorra": {
+        "frequency_band": "915 MHz",
+        "lorawan_region": "US915",
+        "rf_testing_required": "Yes",
+        "hazloc_cert_required": "Yes",
+        "label_requirements": "None",
+        "iot_cybersecurity_regulations": "CMMC",
+        "lora_alliance_certification": "Available"
+    },
+    "Argentina": {
+        "frequency_band": "915 MHz",
+        "lorawan_region": "US915",
+        "rf_testing_required": "Yes",
+        "hazloc_cert_required": "Yes",
+        "label_requirements": "None",
+        "iot_cybersecurity_regulations": "CMMC",
+        "lora_alliance_certification": "Available"
+    },
+    "Armenia": {
+        "frequency_band": "915 MHz",
+        "lorawan_region": "US915",
+        "rf_testing_required": "Yes",
+        "hazloc_cert_required": "Yes",
+        "label_requirements": "None",
+        "iot_cybersecurity_regulations": "CMMC",
+        "lora_alliance_certification": "Available"
+    },
+    "American Samoa": {
+        "frequency_band": "915 MHz",
+        "lorawan_region": "US915",
+        "rf_testing_required": "Yes",
+        "hazloc_cert_required": "Yes",
+        "label_requirements": "None",
+        "iot_cybersecurity_regulations": "CMMC",
+        "lora_alliance_certification": "Available"
+    },
+    "Antarctica": {
+        "frequency_band": "915 MHz",
+        "lorawan_region": "US915",
+        "rf_testing_required": "Yes",
+        "hazloc_cert_required": "Yes",
+        "label_requirements": "None",
+        "iot_cybersecurity_regulations": "CMMC",
+        "lora_alliance_certification": "Available"
+    },
+    "Ashmore and Cartier Islands": {
+        "frequency_band": "915 MHz",
+        "lorawan_region": "US915",
+        "rf_testing_required": "Yes",
+        "hazloc_cert_required": "Yes",
+        "label_requirements": "None",
+        "iot_cybersecurity_regulations": "CMMC",
+        "lora_alliance_certification": "Available"
+    },
+    "Antigua and Barbuda": {
+        "frequency_band": "915 MHz",
+        "lorawan_region": "US915",
+        "rf_testing_required": "Yes",
+        "hazloc_cert_required": "Yes",
+        "label_requirements": "None",
+        "iot_cybersecurity_regulations": "CMMC",
+        "lora_alliance_certification": "Available"
+    },
+    "Australia": {
+        "frequency_band": "915 MHz",
+        "lorawan_region": "US915",
+        "rf_testing_required": "Yes",
+        "hazloc_cert_required": "Yes",
+        "label_requirements": "None",
+        "iot_cybersecurity_regulations": "CMMC",
+        "lora_alliance_certification": "Available"
+    },
+    "Austria": {
+        "frequency_band": "915 MHz",
+        "lorawan_region": "US915",
+        "rf_testing_required": "Yes",
+        "hazloc_cert_required": "Yes",
+        "label_requirements": "None",
+        "iot_cybersecurity_regulations": "CMMC",
+        "lora_alliance_certification": "Available"
+    },
+    "Azerbaijan": {
+        "frequency_band": "915 MHz",
+        "lorawan_region": "US915",
+        "rf_testing_required": "Yes",
+        "hazloc_cert_required": "Yes",
+        "label_requirements": "None",
+        "iot_cybersecurity_regulations": "CMMC",
+        "lora_alliance_certification": "Available"
+    },
+    "Burundi": {
+        "frequency_band": "915 MHz",
+        "lorawan_region": "US915",
+        "rf_testing_required": "Yes",
+        "hazloc_cert_required": "Yes",
+        "label_requirements": "None",
+        "iot_cybersecurity_regulations": "CMMC",
+        "lora_alliance_certification": "Available"
+    },
+    
+    "United States": {
+        "frequency_band": "915 MHz",
+        "lorawan_region": "US915",
+        "rf_testing_required": "Yes",
+        "hazloc_cert_required": "Yes",
+        "label_requirements": "None",
+        "iot_cybersecurity_regulations": "CMMC",
+        "lora_alliance_certification": "Available"
+    },
+    "Germany": {
+        "frequency_band": "868 MHz",
+        "lorawan_region": "EU868",
+        "rf_testing_required": "Yes",
+        "hazloc_cert_required": "Yes",
+        "label_requirements": "CE Mark",
+        "iot_cybersecurity_regulations": "GDPR",
+        "lora_alliance_certification": "Available"
+    }
+    // Add more countries as needed...
+}

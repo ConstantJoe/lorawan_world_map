@@ -1,179 +1,2297 @@
-United Arab Emirates
-French Southern and Antarctic Lands
-
-TODO: write a python file to generate this... get countries from countries.geojson
 {
-    "Aruba": {
-        "frequency_band": "915 MHz",
-        "lorawan_region": "US915",
-        "rf_testing_required": "Yes",
-        "hazloc_cert_required": "Yes",
-        "label_requirements": "None",
-        "iot_cybersecurity_regulations": "CMMC",
-        "lora_alliance_certification": "Available"
-    },
     "Afghanistan": {
-        "frequency_band": "915 MHz",
-        "lorawan_region": "US915",
-        "rf_testing_required": "Yes",
-        "hazloc_cert_required": "Yes",
-        "label_requirements": "None",
-        "iot_cybersecurity_regulations": "CMMC",
-        "lora_alliance_certification": "Available"
+        "frequency_band": "TBD",
+        "lorawan_region": "TBD",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
     },
-    "Angola": {
-        "frequency_band": "915 MHz",
-        "lorawan_region": "US915",
-        "rf_testing_required": "Yes",
-        "hazloc_cert_required": "Yes",
-        "label_requirements": "None",
-        "iot_cybersecurity_regulations": "CMMC",
-        "lora_alliance_certification": "Available"
-    },
-    "Anguilla": {
-        "frequency_band": "915 MHz",
-        "lorawan_region": "US915",
-        "rf_testing_required": "Yes",
-        "hazloc_cert_required": "Yes",
-        "label_requirements": "None",
-        "iot_cybersecurity_regulations": "CMMC",
-        "lora_alliance_certification": "Available"
-    },
-    "Albania": {
-        "frequency_band": "915 MHz",
-        "lorawan_region": "US915",
-        "rf_testing_required": "Yes",
-        "hazloc_cert_required": "Yes",
-        "label_requirements": "None",
-        "iot_cybersecurity_regulations": "CMMC",
-        "lora_alliance_certification": "Available"
+    "Akrotiri Sovereign Base Area": {
+        "frequency_band": "TBD",
+        "lorawan_region": "TBD",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
     },
     "Aland": {
-        "frequency_band": "915 MHz",
-        "lorawan_region": "US915",
-        "rf_testing_required": "Yes",
-        "hazloc_cert_required": "Yes",
-        "label_requirements": "None",
-        "iot_cybersecurity_regulations": "CMMC",
-        "lora_alliance_certification": "Available"
+        "frequency_band": "863-870MHz",
+        "lorawan_region": "EU868",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
     },
-    "Andorra": {
-        "frequency_band": "915 MHz",
-        "lorawan_region": "US915",
-        "rf_testing_required": "Yes",
-        "hazloc_cert_required": "Yes",
-        "label_requirements": "None",
-        "iot_cybersecurity_regulations": "CMMC",
-        "lora_alliance_certification": "Available"
+    "Albania": {
+        "frequency_band": "862-873MHz, 915-918MHz",
+        "lorawan_region": "EU868, AS923-3",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
     },
-    "Argentina": {
-        "frequency_band": "915 MHz",
-        "lorawan_region": "US915",
-        "rf_testing_required": "Yes",
-        "hazloc_cert_required": "Yes",
-        "label_requirements": "None",
-        "iot_cybersecurity_regulations": "CMMC",
-        "lora_alliance_certification": "Available"
-    },
-    "Armenia": {
-        "frequency_band": "915 MHz",
-        "lorawan_region": "US915",
-        "rf_testing_required": "Yes",
-        "hazloc_cert_required": "Yes",
-        "label_requirements": "None",
-        "iot_cybersecurity_regulations": "CMMC",
-        "lora_alliance_certification": "Available"
+    "Algeria": {
+        "frequency_band": "862-870MHz",
+        "lorawan_region": "EU868",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
     },
     "American Samoa": {
-        "frequency_band": "915 MHz",
+        "frequency_band": "902-928MHz",
         "lorawan_region": "US915",
-        "rf_testing_required": "Yes",
-        "hazloc_cert_required": "Yes",
-        "label_requirements": "None",
-        "iot_cybersecurity_regulations": "CMMC",
-        "lora_alliance_certification": "Available"
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Andorra": {
+        "frequency_band": "863-870MHz",
+        "lorawan_region": "EU868",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Angola": {
+        "frequency_band": "TBD",
+        "lorawan_region": "TBD",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Anguilla": {
+        "frequency_band": "915-928MHz",
+        "lorawan_region": "AU915",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
     },
     "Antarctica": {
-        "frequency_band": "915 MHz",
-        "lorawan_region": "US915",
-        "rf_testing_required": "Yes",
-        "hazloc_cert_required": "Yes",
-        "label_requirements": "None",
-        "iot_cybersecurity_regulations": "CMMC",
-        "lora_alliance_certification": "Available"
-    },
-    "Ashmore and Cartier Islands": {
-        "frequency_band": "915 MHz",
-        "lorawan_region": "US915",
-        "rf_testing_required": "Yes",
-        "hazloc_cert_required": "Yes",
-        "label_requirements": "None",
-        "iot_cybersecurity_regulations": "CMMC",
-        "lora_alliance_certification": "Available"
+        "frequency_band": "TBD",
+        "lorawan_region": "TBD",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
     },
     "Antigua and Barbuda": {
-        "frequency_band": "915 MHz",
-        "lorawan_region": "US915",
-        "rf_testing_required": "Yes",
-        "hazloc_cert_required": "Yes",
-        "label_requirements": "None",
-        "iot_cybersecurity_regulations": "CMMC",
-        "lora_alliance_certification": "Available"
+        "frequency_band": "TBD",
+        "lorawan_region": "TBD",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Argentina": {
+        "frequency_band": "915-928MHz",
+        "lorawan_region": "AU915",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Armenia": {
+        "frequency_band": "863-870MHz",
+        "lorawan_region": "EU868",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Aruba": {
+        "frequency_band": "TBD",
+        "lorawan_region": "TBD",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Ashmore and Cartier Islands": {
+        "frequency_band": "TBD",
+        "lorawan_region": "TBD",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
     },
     "Australia": {
-        "frequency_band": "915 MHz",
-        "lorawan_region": "US915",
-        "rf_testing_required": "Yes",
-        "hazloc_cert_required": "Yes",
-        "label_requirements": "None",
-        "iot_cybersecurity_regulations": "CMMC",
-        "lora_alliance_certification": "Available"
+        "frequency_band": "915-928MHz",
+        "lorawan_region": "AS923-1, AU915",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
     },
     "Austria": {
-        "frequency_band": "915 MHz",
-        "lorawan_region": "US915",
-        "rf_testing_required": "Yes",
-        "hazloc_cert_required": "Yes",
-        "label_requirements": "None",
-        "iot_cybersecurity_regulations": "CMMC",
-        "lora_alliance_certification": "Available"
+        "frequency_band": "863-870MHz",
+        "lorawan_region": "EU868",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
     },
     "Azerbaijan": {
-        "frequency_band": "915 MHz",
+        "frequency_band": "TBD",
+        "lorawan_region": "TBD",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Bahrain": {
+        "frequency_band": "863-870MHz",
+        "lorawan_region": "EU868",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Bajo Nuevo Bank (Petrel Is.)": {
+        "frequency_band": "TBD",
+        "lorawan_region": "TBD",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Bangladesh": {
+        "frequency_band": "922-925MHz",
+        "lorawan_region": "AS923-1",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Barbados": {
+        "frequency_band": "902-928MHz",
+        "lorawan_region": "AU915",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Baykonur Cosmodrome": {
+        "frequency_band": "TBD",
+        "lorawan_region": "TBD",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Belarus": {
+        "frequency_band": "864.4-868.6MHz, 869-869.2MHz, 869.4-869.65MHz, 869.7-870MHz",
+        "lorawan_region": "EU868",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Belgium": {
+        "frequency_band": "863-870MHz",
+        "lorawan_region": "EU868",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Belize": {
+        "frequency_band": "902-928MHz",
+        "lorawan_region": "AU915",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Benin": {
+        "frequency_band": "863-870MHz",
+        "lorawan_region": "EU868",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Bermuda": {
+        "frequency_band": "902-928MHz",
         "lorawan_region": "US915",
-        "rf_testing_required": "Yes",
-        "hazloc_cert_required": "Yes",
-        "label_requirements": "None",
-        "iot_cybersecurity_regulations": "CMMC",
-        "lora_alliance_certification": "Available"
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Bhutan": {
+        "frequency_band": "863-870MHz",
+        "lorawan_region": "EU868",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Bolivia": {
+        "frequency_band": "915-930MHz",
+        "lorawan_region": "AS923-1",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Bosnia and Herzegovina": {
+        "frequency_band": "863-870MHz",
+        "lorawan_region": "EU868",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Botswana": {
+        "frequency_band": "863-870MHz",
+        "lorawan_region": "EU868",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Brazil": {
+        "frequency_band": "915-928MHz",
+        "lorawan_region": "AU915",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "British Indian Ocean Territory": {
+        "frequency_band": "TBD",
+        "lorawan_region": "TBD",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "British Virgin Islands": {
+        "frequency_band": "TBD",
+        "lorawan_region": "TBD",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Brunei": {
+        "frequency_band": "866-870MHz, 920-925MHz",
+        "lorawan_region": "EU868, AS923-1",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Bulgaria": {
+        "frequency_band": "863-870MHz",
+        "lorawan_region": "EU868",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Burkina Faso": {
+        "frequency_band": "TBD",
+        "lorawan_region": "TBD",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
     },
     "Burundi": {
-        "frequency_band": "915 MHz",
-        "lorawan_region": "US915",
-        "rf_testing_required": "Yes",
-        "hazloc_cert_required": "Yes",
-        "label_requirements": "None",
-        "iot_cybersecurity_regulations": "CMMC",
-        "lora_alliance_certification": "Available"
+        "frequency_band": "868-870MHz",
+        "lorawan_region": "EU868",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
     },
-    
-    "United States": {
-        "frequency_band": "915 MHz",
+    "Cambodia": {
+        "frequency_band": "866-870MHz, 923-923MHz",
+        "lorawan_region": "EU868, AS923-1",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Cameroon": {
+        "frequency_band": "TBD",
+        "lorawan_region": "TBD",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Canada": {
+        "frequency_band": "902-928MHz",
         "lorawan_region": "US915",
-        "rf_testing_required": "Yes",
-        "hazloc_cert_required": "Yes",
-        "label_requirements": "None",
-        "iot_cybersecurity_regulations": "CMMC",
-        "lora_alliance_certification": "Available"
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Cape Verde": {
+        "frequency_band": "863-870MHz",
+        "lorawan_region": "EU868",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Cayman Islands": {
+        "frequency_band": "TBD",
+        "lorawan_region": "TBD",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Central African Republic": {
+        "frequency_band": "TBD",
+        "lorawan_region": "TBD",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Chad": {
+        "frequency_band": "TBD",
+        "lorawan_region": "TBD",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Chile": {
+        "frequency_band": "915-928MHz",
+        "lorawan_region": "AU915",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "China": {
+        "frequency_band": "470-510MHz",
+        "lorawan_region": "CN470",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Clipperton Island": {
+        "frequency_band": "TBD",
+        "lorawan_region": "TBD",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Colombia": {
+        "frequency_band": "915-928MHz",
+        "lorawan_region": "AU915",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Comoros": {
+        "frequency_band": "862-876MHz, 915-921MHz",
+        "lorawan_region": "EU868, AS923-3",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Cook Islands": {
+        "frequency_band": "864-868MHz, 915-928MHz",
+        "lorawan_region": "IN865, AS923-1, AU915",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Coral Sea Islands": {
+        "frequency_band": "TBD",
+        "lorawan_region": "TBD",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Costa Rica": {
+        "frequency_band": "920.5-928MHz",
+        "lorawan_region": "AS923-1",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Croatia": {
+        "frequency_band": "863-870MHz",
+        "lorawan_region": "EU868",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Cuba": {
+        "frequency_band": "915-921MHz",
+        "lorawan_region": "AS923-3",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Cura\u00e7ao": {
+        "frequency_band": "920-925MHz",
+        "lorawan_region": "AS923-1",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Cyprus": {
+        "frequency_band": "863-870MHz",
+        "lorawan_region": "EU868",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Cyprus No Mans Area": {
+        "frequency_band": "TBD",
+        "lorawan_region": "TBD",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Czech Republic": {
+        "frequency_band": "863-870MHz",
+        "lorawan_region": "EU868",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Democratic Republic of the Congo": {
+        "frequency_band": "TBD",
+        "lorawan_region": "TBD",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Denmark": {
+        "frequency_band": "863-870MHz, 915-918MHz",
+        "lorawan_region": "EU868, AS923-3",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Dhekelia Sovereign Base Area": {
+        "frequency_band": "TBD",
+        "lorawan_region": "TBD",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Djibouti": {
+        "frequency_band": "TBD",
+        "lorawan_region": "TBD",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Dominica": {
+        "frequency_band": "902-928MHz",
+        "lorawan_region": "AU915",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Dominican Republic": {
+        "frequency_band": "915-928MHz",
+        "lorawan_region": "AU915",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "East Timor": {
+        "frequency_band": "TBD",
+        "lorawan_region": "TBD",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Ecuador": {
+        "frequency_band": "902-928MHz",
+        "lorawan_region": "AU915",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Egypt": {
+        "frequency_band": "863-870MHz",
+        "lorawan_region": "EU868",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "El Salvador": {
+        "frequency_band": "915-928MHz",
+        "lorawan_region": "AU915",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Equatorial Guinea": {
+        "frequency_band": "868-870MHz",
+        "lorawan_region": "EU868",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Eritrea": {
+        "frequency_band": "TBD",
+        "lorawan_region": "TBD",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Estonia": {
+        "frequency_band": "863-873MHz, 915-918MHz",
+        "lorawan_region": "EU868, AS923-3",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Ethiopia": {
+        "frequency_band": "TBD",
+        "lorawan_region": "TBD",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Falkland Islands": {
+        "frequency_band": "863-870MHz",
+        "lorawan_region": "EU868",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Faroe Islands": {
+        "frequency_band": "863-873MHz",
+        "lorawan_region": "EU868",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Federated States of Micronesia": {
+        "frequency_band": "TBD",
+        "lorawan_region": "TBD",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Fiji": {
+        "frequency_band": "TBD",
+        "lorawan_region": "TBD",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Finland": {
+        "frequency_band": "863-873MHz",
+        "lorawan_region": "EU868",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "France": {
+        "frequency_band": "863-870MHz",
+        "lorawan_region": "EU868",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "French Polynesia": {
+        "frequency_band": "863-873MHz",
+        "lorawan_region": "EU868",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "French Southern and Antarctic Lands": {
+        "frequency_band": "863-873MHz",
+        "lorawan_region": "EU868",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Gabon": {
+        "frequency_band": "TBD",
+        "lorawan_region": "TBD",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Gambia": {
+        "frequency_band": "TBD",
+        "lorawan_region": "TBD",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Georgia": {
+        "frequency_band": "863-873MHz",
+        "lorawan_region": "EU868",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
     },
     "Germany": {
-        "frequency_band": "868 MHz",
+        "frequency_band": "863-870MHz",
         "lorawan_region": "EU868",
-        "rf_testing_required": "Yes",
-        "hazloc_cert_required": "Yes",
-        "label_requirements": "CE Mark",
-        "iot_cybersecurity_regulations": "GDPR",
-        "lora_alliance_certification": "Available"
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Ghana": {
+        "frequency_band": "TBD",
+        "lorawan_region": "TBD",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Gibraltar": {
+        "frequency_band": "863-873MHz",
+        "lorawan_region": "EU868",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Greece": {
+        "frequency_band": "868-870MHz",
+        "lorawan_region": "EU868",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Greenland": {
+        "frequency_band": "863-873MHz",
+        "lorawan_region": "EU868, AS923-3",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Grenada": {
+        "frequency_band": "902-928MHz",
+        "lorawan_region": "AU915",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Guam": {
+        "frequency_band": "902-928MHz",
+        "lorawan_region": "US915",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Guatemala": {
+        "frequency_band": "915-928MHz",
+        "lorawan_region": "AU915",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Guernsey": {
+        "frequency_band": "863-870MHz, 915-918MHz",
+        "lorawan_region": "EU868, AS923-3",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Guinea": {
+        "frequency_band": "TBD",
+        "lorawan_region": "TBD",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Guinea Bissau": {
+        "frequency_band": "TBD",
+        "lorawan_region": "TBD",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Guyana": {
+        "frequency_band": "TBD",
+        "lorawan_region": "TBD",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Haiti": {
+        "frequency_band": "TBD",
+        "lorawan_region": "TBD",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Heard Island and McDonald Islands": {
+        "frequency_band": "915-928MHz",
+        "lorawan_region": "AS923-1, AU915",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Honduras": {
+        "frequency_band": "915-928MHz",
+        "lorawan_region": "AU915",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Hong Kong S.A.R.": {
+        "frequency_band": "865-868MHz, 920-925MHz",
+        "lorawan_region": "IN865, AS923-1",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Hungary": {
+        "frequency_band": "863-873MHz, 915-918MHz",
+        "lorawan_region": "EU868, AS923-3",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Iceland": {
+        "frequency_band": "863-873MHz",
+        "lorawan_region": "EU868",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "India": {
+        "frequency_band": "865-867MHz",
+        "lorawan_region": "IN865",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Indian Ocean Territories": {
+        "frequency_band": "TBD",
+        "lorawan_region": "TBD",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Indonesia": {
+        "frequency_band": "920-923MHz",
+        "lorawan_region": "AS923-2",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Iran": {
+        "frequency_band": "863-873MHz, 915-918MHz",
+        "lorawan_region": "EU868, AS923-3",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Iraq": {
+        "frequency_band": "TBD",
+        "lorawan_region": "TBD",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Ireland": {
+        "frequency_band": "863-873MHz, 915-918MHz",
+        "lorawan_region": "EU868, AS923-3",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Isle of Man": {
+        "frequency_band": "863-873MHz, 915-918MHz",
+        "lorawan_region": "EU868, AS923-3",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Israel": {
+        "frequency_band": "917-920MHz",
+        "lorawan_region": "AS923-4",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Italy": {
+        "frequency_band": "863-870MHz",
+        "lorawan_region": "EU868",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Ivory Coast": {
+        "frequency_band": "868-870MHz",
+        "lorawan_region": "EU868",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Jamaica": {
+        "frequency_band": "915-928MHz",
+        "lorawan_region": "AU915",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Japan": {
+        "frequency_band": "902.6-928MHz",
+        "lorawan_region": "AS923-1",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Jersey": {
+        "frequency_band": "863-873MHz, 915-918MHz",
+        "lorawan_region": "EU868, AS923-3",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Jordan": {
+        "frequency_band": "865-868MHz, 915-921MHz",
+        "lorawan_region": "IN865, AS923-3",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Kazakhstan": {
+        "frequency_band": "868-870MHz",
+        "lorawan_region": "IN865",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Kenya": {
+        "frequency_band": "868-870MHz",
+        "lorawan_region": "EU868",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Kiribati": {
+        "frequency_band": "TBD",
+        "lorawan_region": "TBD",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Kosovo": {
+        "frequency_band": "TBD",
+        "lorawan_region": "TBD",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Kuwait": {
+        "frequency_band": "843-876MHz, 915-921MHz",
+        "lorawan_region": "EU868, AS923-3",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Kyrgyzstan": {
+        "frequency_band": "TBD",
+        "lorawan_region": "TBD",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Laos": {
+        "frequency_band": "862-875MHz, 923-925MHz",
+        "lorawan_region": "EU868, AS923-1",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Latvia": {
+        "frequency_band": "863-870MHz",
+        "lorawan_region": "EU868",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Lebanon": {
+        "frequency_band": "863-870MHz",
+        "lorawan_region": "EU868",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Lesotho": {
+        "frequency_band": "TBD",
+        "lorawan_region": "TBD",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Liberia": {
+        "frequency_band": "TBD",
+        "lorawan_region": "TBD",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Libya": {
+        "frequency_band": "TBD",
+        "lorawan_region": "TBD",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Liechtenstein": {
+        "frequency_band": "863-873MHz, 915-918MHz",
+        "lorawan_region": "EU868, AS923-3",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Lithuania": {
+        "frequency_band": "863-870MHz",
+        "lorawan_region": "EU868",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Luxembourg": {
+        "frequency_band": "863-873MHz, 915-918MHz",
+        "lorawan_region": "EU868, AS923-3",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Macao S.A.R": {
+        "frequency_band": "920-925MHz",
+        "lorawan_region": "AS923-1",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Macedonia": {
+        "frequency_band": "863-870MHz",
+        "lorawan_region": "EU868",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Madagascar": {
+        "frequency_band": "863-870MHz",
+        "lorawan_region": "EU868",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Malawi": {
+        "frequency_band": "TBD",
+        "lorawan_region": "TBD",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Malaysia": {
+        "frequency_band": "916-919MHz, 919-924MHz",
+        "lorawan_region": "AS923-1",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Maldives": {
+        "frequency_band": "TBD",
+        "lorawan_region": "TBD",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Mali": {
+        "frequency_band": "TBD",
+        "lorawan_region": "TBD",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Malta": {
+        "frequency_band": "863-870MHz",
+        "lorawan_region": "EU868",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Marshall Islands": {
+        "frequency_band": "TBD",
+        "lorawan_region": "TBD",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Mauritania": {
+        "frequency_band": "863-870MHz",
+        "lorawan_region": "EU868",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Mauritius": {
+        "frequency_band": "863-870MHz",
+        "lorawan_region": "EU868",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Mexico": {
+        "frequency_band": "902-928MHz",
+        "lorawan_region": "US915",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Moldova": {
+        "frequency_band": "862-873MHz, 915-928MHz",
+        "lorawan_region": "EU868, AS923-3",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Monaco": {
+        "frequency_band": "863-870MHz",
+        "lorawan_region": "EU868",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Mongolia": {
+        "frequency_band": "TBD",
+        "lorawan_region": "TBD",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Montenegro": {
+        "frequency_band": "863-870MHz",
+        "lorawan_region": "EU868",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Montserrat": {
+        "frequency_band": "902-928MHz",
+        "lorawan_region": "AU915",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Morocco": {
+        "frequency_band": "TBD",
+        "lorawan_region": "TBD",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Mozambique": {
+        "frequency_band": "TBD",
+        "lorawan_region": "TBD",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Myanmar": {
+        "frequency_band": "919-924MHz",
+        "lorawan_region": "AS923-1",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Namibia": {
+        "frequency_band": "868-870MHz",
+        "lorawan_region": "EU868",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Nauru": {
+        "frequency_band": "TBD",
+        "lorawan_region": "TBD",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Nepal": {
+        "frequency_band": "TBD",
+        "lorawan_region": "TBD",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Netherlands": {
+        "frequency_band": "863-870MHz",
+        "lorawan_region": "EU868",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "New Caledonia": {
+        "frequency_band": "863-870MHz",
+        "lorawan_region": "EU868",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "New Zealand": {
+        "frequency_band": "864-868MHz, 915-928MHz",
+        "lorawan_region": "IN865, AS923-1, AU915",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Nicaragua": {
+        "frequency_band": "915-928MHz",
+        "lorawan_region": "AU915",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Niger": {
+        "frequency_band": "865-868MHz",
+        "lorawan_region": "IN865",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Nigeria": {
+        "frequency_band": "868-870MHz",
+        "lorawan_region": "EU868",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Niue": {
+        "frequency_band": "864-868MHz, 915-928MHz",
+        "lorawan_region": "IN865, AS923-1, AU915",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Norfolk Island": {
+        "frequency_band": "915-928MHz",
+        "lorawan_region": "AS923-1, AU915",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "North Korea": {
+        "frequency_band": "TBD",
+        "lorawan_region": "TBD",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Northern Cyprus": {
+        "frequency_band": "TBD",
+        "lorawan_region": "TBD",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Northern Mariana Islands": {
+        "frequency_band": "902-928MHz",
+        "lorawan_region": "US915",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Norway": {
+        "frequency_band": "863-873MHz, 915-918MHz",
+        "lorawan_region": "EU868, AS923-3",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Oman": {
+        "frequency_band": "863-870MHz",
+        "lorawan_region": "EU868",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Pakistan": {
+        "frequency_band": "865-869MHz, 920-925MHz",
+        "lorawan_region": "IN865, AS923-1",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Palau": {
+        "frequency_band": "TBD",
+        "lorawan_region": "TBD",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Palestine": {
+        "frequency_band": "TBD",
+        "lorawan_region": "TBD",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Panama": {
+        "frequency_band": "902-928MHz",
+        "lorawan_region": "AU915",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Papua New Guinea": {
+        "frequency_band": "915-928MHz",
+        "lorawan_region": "AS923-1, AU915",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Paraguay": {
+        "frequency_band": "915-928MHz",
+        "lorawan_region": "AU915",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Peru": {
+        "frequency_band": "915-928MHz",
+        "lorawan_region": "AU915",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Philippines": {
+        "frequency_band": "868-869.2MHz, 869.7-870MHz, 915-928MHz",
+        "lorawan_region": "EU868, AS923-3",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Pitcairn Islands": {
+        "frequency_band": "TBD",
+        "lorawan_region": "TBD",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Poland": {
+        "frequency_band": "863-873MHz, 915-918MHz",
+        "lorawan_region": "EU868, AS923-3",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Portugal": {
+        "frequency_band": "863-870MHz",
+        "lorawan_region": "EU868",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Puerto Rico": {
+        "frequency_band": "902-928MHz",
+        "lorawan_region": "US915",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Qatar": {
+        "frequency_band": "863-870MHz, 915-921MHz",
+        "lorawan_region": "EU868, AS923-3",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Republic of Congo": {
+        "frequency_band": "TBD",
+        "lorawan_region": "TBD",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Republic of Serbia": {
+        "frequency_band": "863-870MHz",
+        "lorawan_region": "EU868",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Romania": {
+        "frequency_band": "863-870MHz",
+        "lorawan_region": "EU868",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Russia": {
+        "frequency_band": "864-865MHz, 866-868MHz, 868.7-869.2MHz",
+        "lorawan_region": "RU864",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Rwanda": {
+        "frequency_band": "863-870MHz",
+        "lorawan_region": "EU868",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Saint Barthelemy": {
+        "frequency_band": "863-870MHz",
+        "lorawan_region": "EU868",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Saint Helena": {
+        "frequency_band": "TBD",
+        "lorawan_region": "TBD",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Saint Kitts and Nevis": {
+        "frequency_band": "902-928MHz",
+        "lorawan_region": "AU915",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Saint Lucia": {
+        "frequency_band": "902-928MHz",
+        "lorawan_region": "AU915",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Saint Martin": {
+        "frequency_band": "863-870MHz",
+        "lorawan_region": "EU868",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Saint Pierre and Miquelon": {
+        "frequency_band": "863-870MHz",
+        "lorawan_region": "EU868",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Saint Vincent and the Grenadines": {
+        "frequency_band": "902-928MHz",
+        "lorawan_region": "AU915",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Samoa": {
+        "frequency_band": "868-870MHz",
+        "lorawan_region": "EU868",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "San Marino": {
+        "frequency_band": "863-870MHz",
+        "lorawan_region": "EU868",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Sao Tome and Principe": {
+        "frequency_band": "TBD",
+        "lorawan_region": "TBD",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Saudi Arabia": {
+        "frequency_band": "863-875.8MHz, 915-921MHz",
+        "lorawan_region": "EU868, AS923-3",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Scarborough Reef": {
+        "frequency_band": "TBD",
+        "lorawan_region": "TBD",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Senegal": {
+        "frequency_band": "868-870MHz",
+        "lorawan_region": "EU868",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Serranilla Bank": {
+        "frequency_band": "TBD",
+        "lorawan_region": "TBD",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Seychelles": {
+        "frequency_band": "TBD",
+        "lorawan_region": "TBD",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Siachen Glacier": {
+        "frequency_band": "TBD",
+        "lorawan_region": "TBD",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Sierra Leone": {
+        "frequency_band": "TBD",
+        "lorawan_region": "TBD",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Singapore": {
+        "frequency_band": "920-925MHz",
+        "lorawan_region": "AS923-1",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Sint Maarten": {
+        "frequency_band": "TBD",
+        "lorawan_region": "TBD",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Slovakia": {
+        "frequency_band": "863-873MHz, 915-918MHz",
+        "lorawan_region": "EU868, AS923-3",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Slovenia": {
+        "frequency_band": "863-873MHz, 915-918MHz",
+        "lorawan_region": "EU868, AS923-3",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Solomon Islands": {
+        "frequency_band": "918-926MHz",
+        "lorawan_region": "AS923-1",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Somalia": {
+        "frequency_band": "863-870MHz, 915-918MHz",
+        "lorawan_region": "EU868, AS923-3",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Somaliland": {
+        "frequency_band": "TBD",
+        "lorawan_region": "TBD",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "South Africa": {
+        "frequency_band": "868-868.6MHz, 868.7-869.2MHz, 869.4-869.65MHz, 869.7-870MHz",
+        "lorawan_region": "EU868",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "South Georgia and South Sandwich Islands": {
+        "frequency_band": "863-873MHz, 915-918MHz",
+        "lorawan_region": "EU868, AS923-3",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "South Korea": {
+        "frequency_band": "917-923.5MHz",
+        "lorawan_region": "KR920",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "South Sudan": {
+        "frequency_band": "TBD",
+        "lorawan_region": "TBD",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Spain": {
+        "frequency_band": "863-870MHz",
+        "lorawan_region": "EU868",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Spratly Islands": {
+        "frequency_band": "TBD",
+        "lorawan_region": "TBD",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Sri Lanka": {
+        "frequency_band": "920-924MHz",
+        "lorawan_region": "AS923-1",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Sudan": {
+        "frequency_band": "TBD",
+        "lorawan_region": "TBD",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Suriname": {
+        "frequency_band": "915-928MHz",
+        "lorawan_region": "AU915",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Swaziland": {
+        "frequency_band": "TBD",
+        "lorawan_region": "TBD",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Sweden": {
+        "frequency_band": "868-870MHz",
+        "lorawan_region": "EU868",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Switzerland": {
+        "frequency_band": "863-873MHz, 915-918MHz",
+        "lorawan_region": "EU868, AS923-3",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Syria": {
+        "frequency_band": "863-876MHz, 915-921MHz",
+        "lorawan_region": "EU868, AS923-3",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Taiwan": {
+        "frequency_band": "920-925MHz",
+        "lorawan_region": "AS923-1",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Tajikistan": {
+        "frequency_band": "TBD",
+        "lorawan_region": "TBD",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Thailand": {
+        "frequency_band": "920-925MHz",
+        "lorawan_region": "AS923-1",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "The Bahamas": {
+        "frequency_band": "902-928MHz",
+        "lorawan_region": "US915",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Togo": {
+        "frequency_band": "TBD",
+        "lorawan_region": "TBD",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Tonga": {
+        "frequency_band": "915-928MHz",
+        "lorawan_region": "AU915",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Trinidad and Tobago": {
+        "frequency_band": "902-928MHz",
+        "lorawan_region": "AU915",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Tunisia": {
+        "frequency_band": "863-870MHz",
+        "lorawan_region": "EU868",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Turkey": {
+        "frequency_band": "863-870MHz",
+        "lorawan_region": "EU868",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Turkmenistan": {
+        "frequency_band": "TBD",
+        "lorawan_region": "TBD",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Turks and Caicos Islands": {
+        "frequency_band": "915-928MHz",
+        "lorawan_region": "AU915",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Tuvalu": {
+        "frequency_band": "TBD",
+        "lorawan_region": "TBD",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "US Naval Base Guantanamo Bay": {
+        "frequency_band": "TBD",
+        "lorawan_region": "TBD",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Uganda": {
+        "frequency_band": "863-867.6MHz, 923-923MHz",
+        "lorawan_region": "IN865, AS923-1",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Ukraine": {
+        "frequency_band": "863-870MHz",
+        "lorawan_region": "EU868",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "United Arab Emirates": {
+        "frequency_band": "863-875.8MHz, 915-918MHz",
+        "lorawan_region": "EU868, AS923-3",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "United Kingdom": {
+        "frequency_band": "863-873MHz, 915-918MHz",
+        "lorawan_region": "EU868, AS923-3",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "United Republic of Tanzania": {
+        "frequency_band": "920-925MHz",
+        "lorawan_region": "AS923-1",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "United States Minor Outlying Islands": {
+        "frequency_band": "902-928MHz",
+        "lorawan_region": "US915",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "United States Virgin Islands": {
+        "frequency_band": "902-928MHz",
+        "lorawan_region": "US915",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "United States of America": {
+        "frequency_band": "902-928MHz",
+        "lorawan_region": "US915",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Uruguay": {
+        "frequency_band": "915-928MHz",
+        "lorawan_region": "AU915",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Uzbekistan": {
+        "frequency_band": "TBD",
+        "lorawan_region": "TBD",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Vanuatu": {
+        "frequency_band": "863-869MHz, 915-918MHz",
+        "lorawan_region": "IN865, AS923-3",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Vatican": {
+        "frequency_band": "863-870MHz",
+        "lorawan_region": "EU868",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Venezuela": {
+        "frequency_band": "922-928MHz",
+        "lorawan_region": "AS923-1",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Vietnam": {
+        "frequency_band": "918-923MHz",
+        "lorawan_region": "AS923-2",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Wallis and Futuna": {
+        "frequency_band": "863-870MHz",
+        "lorawan_region": "EU868",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Western Sahara": {
+        "frequency_band": "TBD",
+        "lorawan_region": "TBD",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Yemen": {
+        "frequency_band": "TBD",
+        "lorawan_region": "TBD",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Zambia": {
+        "frequency_band": "868-870MHz",
+        "lorawan_region": "EU868",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
+    },
+    "Zimbabwe": {
+        "frequency_band": "868-870MHz",
+        "lorawan_region": "EU868",
+        "rf_testing_required": "TBD",
+        "hazloc_cert_required": "TBD",
+        "label_requirements": "TBD",
+        "iot_cybersecurity_regulations": "TBD",
+        "lora_alliance_certification": "TBD"
     }
-    // Add more countries as needed...
 }

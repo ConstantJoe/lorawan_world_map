@@ -1,0 +1,75 @@
+[
+    {
+        "key": "lorawan_region",
+        "label": "LoRaWAN region",
+        "hover": ["frequency_band"],
+        "values": [
+            {"value": "EU868", "color": "#257de0"},
+            {"value": "AU915", "color": "#f47230"},
+            {"value": "US915", "color": "#6a4ce2"},
+            {"value": "AS923-1", "color": "#00b894"},
+            {"value": "AS923-2", "color": "#00806a"},
+            {"value": "AS923-3", "color": "#7fe3cc"},
+            {"value": "AS923-4", "color": "#004f41"},
+            {"value": "IN865", "color": "#ee7fac"},
+            {"value": "CN470", "color": "#f2a600"},
+            {"value": "KR920", "color": "#008a17"},
+            {"value": "RU864", "color": "#ec4647"}
+        ]
+    },
+    {
+        "key": "frequency_band",
+        "label": "Frequency band"
+    },
+    {
+        "key": "rf_testing_required",
+        "label": "In-country testing required",
+        "values": [
+            {"value": "Yes", "color": "#257de0"},
+            {"value": "No", "color": "#f47230"}
+        ]
+    },
+    {
+        "key": "hazloc_cert_required",
+        "label": "Hazardous location certification",
+        "values": [
+            {"value": "IECEx", "color": "#257de0"},
+            {"value": "ATEX", "color": "#f47230"},
+            {"value": "UKCA", "color": "#6a4ce2"},
+            {"value": "UL", "color": "#00b894"},
+            {"value": "C-UL", "color": "#00806a"},
+            {"value": "CCC", "color": "#f2a600"},
+            {"value": "PESO", "color": "#ee7fac"},
+            {"value": "JPEx", "color": "#008a17"},
+            {"value": "EAC Ex", "color": "#ec4647"},
+            {"value": "INMETRO", "color": "#8d5a2b"},
+            {"value": "KCs", "color": "#b39ddb"},
+            {"value": "TS", "color": "#1aa3c4"},
+            {"value": "IA", "color": "#a3b800"}
+        ]
+    },
+    {
+        "key": "label_requirements",
+        "label": "Label requirements",
+        "values": [
+            {"value": "Yes", "color": "#257de0"},
+            {"value": "No", "color": "#f47230"}
+        ]
+    },
+    {
+        "key": "iot_cybersecurity_regulations",
+        "label": "IoT cybersecurity regulations",
+        "no_data_label": "No known regulations",
+        "values": [
+            {"value": "*", "label": "Has a regulation", "color": "#257de0"}
+        ]
+    },
+    {
+        "key": "lora_alliance_certification",
+        "label": "Known LoRaWAN certified devices",
+        "values": [
+            {"value": "Yes", "color": "#257de0"},
+            {"value": "No", "color": "#f47230"}
+        ]
+    }
+]
